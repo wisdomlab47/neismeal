@@ -1,0 +1,5 @@
+{
+  "name": "NEIS School Meal Finder",
+  "description": "A sophisticated React application to search and browse school meal menus across South Korea using the NEIS Open API, featuring nutritional insights and a modern responsive interface.",
+  "requestFramePermissions": []
+}
